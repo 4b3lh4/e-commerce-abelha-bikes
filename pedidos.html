@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos</title>
+    <link rel="stylesheet" href="pedidos.css">
+</head>
+<body>
+   <!-- HEADER PADRÃO -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Ir para a página inicial">
+        <img class="logo-img" src="abelha.png" alt="Logo da marca" />
+      </a>
+
+      <form class="header__search" role="search" aria-label="Buscar produtos" action="#" method="get">
+        <input type="search" name="q" placeholder="Pesquisar" aria-label="Pesquisar" />
+      </form>
+
+      <nav class="header__nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Landing Page</a></li>
+          <li><a href="loja.html">Loja</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__icons">
+        <a href="https://www.linkedin.com/in/rafael-abellha" class="icon-btn" aria-label="Favoritos">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M12.1 20.3l-.1.1-.1-.1C7.1 16.1 4 13.3 4 9.9 4 7.7 5.7 6 7.9 6c1.2 0 2.4.6 3.1 1.6.7-1 1.9-1.6 3.1-1.6 2.2 0 3.9 1.7 3.9 3.9 0 3.4-3.1 6.2-8 10.4z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </a>
+        <a href="pedidos.html" class="icon-btn" aria-label="Carrinho">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M6 6h14l-1.5 8H8L6 6zm0 0L4 4M9 20a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/rafael-abellha" class="icon-btn" aria-label="Minha conta">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M12 12a4 4 0 100-8 4 4 0 000 8zm7 8a7 7 0 10-14 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+  
+  <!-- CARRINHO -->
+  <section class="cart">
+    <div class="container cart__inner">
+
+      <!-- Lista de itens -->
+      <div class="cart__list">
+        <h2 class="cart__title">Carrinho de Compras</h2>
+
+        <!-- Item 1 -->
+        <article class="cart-item">
+          <img class="cart-item__img" src="canyon-sender-completa.png" alt="Imagem do produto 1">
+          <div class="cart-item__info">
+            <h3 class="ci-title">Canyon Sender CFR Underdog</h3>
+            <div class="ci-sku">#263125b926913b84</div>
+          </div>
+          <div class="cart-item__qty">
+            <button type="button" class="qty-btn" aria-label="Diminuir quantidade">−</button>
+            <input class="qty-input" type="text" value="1" aria-label="Quantidade">
+            <button type="button" class="qty-btn" aria-label="Aumentar quantidade">+</button>
+          </div>
+          <div class="cart-item__price">US$4.449</div>
+          <button class="cart-item__remove" aria-label="Remover item">×</button>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="cart-item">
+          <img class="cart-item__img" src="canyon-sender-completa.png" alt="Imagem do produto 2">
+          <div class="cart-item__info">
+            <h3 class="ci-title">Canyon Sender CFR Underdog</h3>
+            <div class="ci-sku">#534593685345</div>
+          </div>
+          <div class="cart-item__qty">
+            <button type="button" class="qty-btn" aria-label="Diminuir quantidade">−</button>
+            <input class="qty-input" type="text" value="1" aria-label="Quantidade">
+            <button type="button" class="qty-btn" aria-label="Aumentar quantidade">+</button>
+          </div>
+          <div class="cart-item__price">US$4.449</div>
+          <button class="cart-item__remove" aria-label="Remover item">×</button>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="cart-item">
+          <img class="cart-item__img" src="canyon-sender-completa.png" alt="Imagem do produto 3">
+          <div class="cart-item__info">
+            <h3 class="ci-title">Canyon Sender CFR Underdog</h3>
+            <div class="ci-sku">#56323524</div>
+          </div>
+          <div class="cart-item__qty">
+            <button type="button" class="qty-btn" aria-label="Diminuir quantidade">−</button>
+            <input class="qty-input" type="text" value="1" aria-label="Quantidade">
+            <button type="button" class="qty-btn" aria-label="Aumentar quantidade">+</button>
+          </div>
+          <div class="cart-item__price">US$4.449</div>
+          <button class="cart-item__remove" aria-label="Remover item">×</button>
+        </article>
+      </div>
+
+      <!-- Resumo -->
+      <aside class="cart__summary" aria-label="Resumo do Pedido">
+        <h3 class="summary__title">Resumo do Pedido</h3>
+
+        <div class="field">
+          <label class="label">Código de desconto / Promoção</label>
+          <input type="text" class="input" placeholder="Código" aria-label="Código de desconto">
+        </div>
+
+        <div class="field">
+          <label class="label">Número do seu cartão bônus</label>
+          <div class="input-row">
+            <input type="text" class="input" placeholder="Digite o número do cartão" aria-label="Número do cartão bônus">
+            <button class="btn btn-light">Aplicar</button>
+          </div>
+        </div>
+
+        <dl class="summary__totals">
+          <div class="row"><dt>Subtotal</dt><dd>US$13.347</dd></div>
+          <div class="row"><dt>Imposto estimado</dt><dd>US$50</dd></div>
+          <div class="row"><dt>Frete e manuseio estimados</dt><dd>US$29</dd></div>
+          <div class="row total"><dt>Total</dt><dd>US$13.426</dd></div>
+        </dl>
+
+       <a href="cadastro.html"> <button class="btn btn-dark btn-checkout">Finalizar Compra</button></a>
+      </aside>
+
+    </div>
+  </section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="footer__logo" aria-label="Ir para a página inicial">
+        <img class="footer-logo-img" src="abelha.png" alt="Logo da marca">
+      </a>
+
+      <p class="footer__about">
+        We are a residential interior design firm located in Portland.
+        Our boutique-studio offers more than
+      </p>
+
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/rafael-abellha" aria-label="Twitter" class="social-link">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M8.29 20c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.36-.01-.54A8.35 8.35 0 0 0 22 5.92a8.19 8.19 0 0 1-2.36.65 4.12 4.12 0 0 0 1.8-2.27 8.24 8.24 0 0 1-2.61 1 4.1 4.1 0 0 0-7 3.74A11.63 11.63 0 0 1 3.15 4.9a4.1 4.1 0 0 0 1.27 5.48A4.07 4.07 0 0 1 3 9.9v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.1 4.1 0 0 0 3.83 2.85A8.23 8.23 0 0 1 2 19.54a11.62 11.62 0 0 0 6.29 1.84" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/rafael-abellha" aria-label="Facebook" class="social-link">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M14 9h3V6h-3c-1.66 0-3 1.34-3 3v3H8v3h3v6h3v-6h3l1-3h-4V9c0-.55.45-1 1-1z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/rafael-abellha" aria-label="TikTok" class="social-link">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M16.5 3c.4 1.9 1.8 3.9 4 4.3v3.1c-1.5 0-3-.5-4-1.2v5.9a6.9 6.9 0 1 1-6-6.8v3.2a3.1 3.1 0 1 0 2 2.9V3h4z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/rafael-abellha" aria-label="Instagram" class="social-link">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.3a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4zM12 10.5A3.5 3.5 0 1 1 8.5 14 3.5 3.5 0 0 1 12 10.5z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/rafael-abellha" aria-label="YouTube" class="social-link">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M23 12s0-3.6-.46-5.3A3 3 0 0 0 20.4 4.6C18.7 4.1 12 4.1 12 4.1s-6.7 0-8.4.5A3 3 0 0 0 1.46 6.7C1 8.4 1 12 1 12s0 3.6.46 5.3a3 3 0 0 0 2.14 2.1c1.7.5 8.4.5 8.4.5s6.7 0 8.4-.5a3 3 0 0 0 2.14-2.1C23 15.6 23 12 23 12zM10 15.5v-7l6 3.5-6 3.5z" fill="currentColor"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="footer__nav" aria-label="Services">
+      <h4 class="footer__heading">Services</h4>
+      <ul class="footer__list">
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Bonus program</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Gift cards</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Credit and payment</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Service contracts</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Non-cash account</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Payment</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__nav" aria-label="Assistance to the buyer">
+      <h4 class="footer__heading">Assistance to the buyer</h4>
+      <ul class="footer__list">
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Find an order</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Terms of delivery</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Exchange and return of goods</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Guarantee</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Frequently asked questions</a></li>
+        <li><a href="https://www.linkedin.com/in/rafael-abellha">Terms of use of the site</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
